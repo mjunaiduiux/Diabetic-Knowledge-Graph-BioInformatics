@@ -1,0 +1,46 @@
+DATASETS LINKS:
+
+EXACT links + EXACT file to download (no confusion) — just follow this.
+
+👉 Only downloaded relevant files
+
+🧬 1. Gene Ontology (GO) 👉 https://geneontology.org/docs/download-ontology/
+
+📥 Download THIS: ✅ go-basic.obo (recommended version)
+
+🧬 2. GO Annotations (Human Genes) 👉 https://current.geneontology.org/annotations/goa_human.gaf.gz
+
+📥 Download THIS: ✅ goa_human.gaf.gz
+
+🧬 3. NCBI Gene (Diabetes Genes) 👉 NCBI 👉 https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
+
+📥 Download THIS: ✅ gene_info.gz
+
+🧬 4. UniProt (Proteins) 👉 UniProt 👉 https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=reviewed:true+AND+organism_id:9606
+
+📥 Download: Human proteins (TSV format)
+
+🧪 5. ChEBI (Chemicals) 👉 https://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi.obo
+
+📥 Download: ✅ chebi.obo
+
+🧬 6. Disease Ontology 👉 https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/main/src/ontology/doid.obo
+
+📥 Download: ✅ doid.obo
+
+🧬 7. Human Phenotype Ontology (HPO) 👉 https://github.com/obophenotype/human-phenotype-ontology/releases/latest/download/hp.obo
+
+📥 Download: ✅ hp.obo
+
+🧬 8. BioGRID (Gene/Protein Interaction) 👉 https://downloads.thebiogrid.org/BioGRID/Latest-Release/
+
+📥 Download: ✅ BIOGRID-ALL.tab2.zip
+
+🧬 9. KEGG (Pathways)👉 https://www.kaggle.com/datasets/aliabedimadiseh/kegg-genomes-networks-diseases-and-drugs
+
+📥 Download:Pathway + disease data
+
+
+👉 “A disease-centric filtering approach (Diabetes Mellitus) was applied 
+to extract relevant subsets from multiple biomedical repositories, 
+ensuring meaningful integration and computational feasibility.”
